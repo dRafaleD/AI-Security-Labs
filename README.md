@@ -63,6 +63,7 @@ The goal is to understand how modern LLM applications are structured, where trus
 - [Day 50 — Output Schema Validation and Safe Abstention](labs/50-output-schema-validation-and-safe-abstention/notes.md)
 - [Day 51 — Structured Claims and Evidence Verification](labs/51-structured-claims-and-evidence-verification/notes.md)
 - [Day 52 — Claim Units and Evidence Normalization](labs/52-claim-units-and-evidence-normalization/notes.md)
+- [Day 53 — Claim Evidence Conflict and Abstention](labs/53-claim-evidence-conflict-and-abstention/notes.md)
 
 ## Learning path
 
@@ -156,6 +157,7 @@ Amaç modern LLM uygulamalarının nasıl kurulduğunu, trust boundary'lerin ner
 - [Gün 50 — Çıktı Şeması Doğrulama ve Güvenli Çekimserlik](labs/50-output-schema-validation-and-safe-abstention/notes.tr.md)
 - [Gün 51 — Yapılandırılmış İddialar ve Kanıt Doğrulama](labs/51-structured-claims-and-evidence-verification/notes.tr.md)
 - [Gün 52 — İddia Birimleri ve Kanıt Normalizasyonu](labs/52-claim-units-and-evidence-normalization/notes.tr.md)
+- [Gün 53 — İddia Kanıtı Çelişkisi ve Çekimserlik](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -190,8 +192,7 @@ Amaç prompt hilesi ezberlemek değil; verinin nereden geldiğini, hangi compone
 
 AI security çalışmalarını yalnızca sahibi olduğunuz veya test etmek için açık izin aldığınız sistem, uygulama, prompt, model ve ortamlarda gerçekleştirin. Training lab'lerine gerçek secret veya hassas kişisel veri koymayın.
 
-
 ## Latest lab
 
-- **Day 52 — Claim Units and Evidence Normalization**
-- [English notes](labs/52-claim-units-and-evidence-normalization/notes.md) · [Türkçe notlar](labs/52-claim-units-and-evidence-normalization/notes.tr.md) · [Python exercise](labs/52-claim-units-and-evidence-normalization/claim_units.py)
+- **Day 53 — Claim Evidence Conflict and Abstention**
+- [English notes](labs/53-claim-evidence-conflict-and-abstention/notes.md) · [Türkçe notlar](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md) · [Exercise](labs/53-claim-evidence-conflict-and-abstention/claim_review.py)
