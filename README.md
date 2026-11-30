@@ -64,6 +64,7 @@ The goal is to understand how modern LLM applications are structured, where trus
 - [Day 51 — Structured Claims and Evidence Verification](labs/51-structured-claims-and-evidence-verification/notes.md)
 - [Day 52 — Claim Units and Evidence Normalization](labs/52-claim-units-and-evidence-normalization/notes.md)
 - [Day 53 — Claim Evidence Conflict and Abstention](labs/53-claim-evidence-conflict-and-abstention/notes.md)
+- [Day 54 — Independent Evidence and Source Lineage](labs/54-independent-evidence-and-source-lineage/notes.md)
 
 ## Learning path
 
@@ -158,6 +159,7 @@ Amaç modern LLM uygulamalarının nasıl kurulduğunu, trust boundary'lerin ner
 - [Gün 51 — Yapılandırılmış İddialar ve Kanıt Doğrulama](labs/51-structured-claims-and-evidence-verification/notes.tr.md)
 - [Gün 52 — İddia Birimleri ve Kanıt Normalizasyonu](labs/52-claim-units-and-evidence-normalization/notes.tr.md)
 - [Gün 53 — İddia Kanıtı Çelişkisi ve Çekimserlik](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md)
+- [Gün 54 — Bağımsız Kanıt ve Kaynak Soyu](labs/54-independent-evidence-and-source-lineage/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -194,5 +196,5 @@ AI security çalışmalarını yalnızca sahibi olduğunuz veya test etmek için
 
 ## Latest lab
 
-- **Day 53 — Claim Evidence Conflict and Abstention**
-- [English notes](labs/53-claim-evidence-conflict-and-abstention/notes.md) · [Türkçe notlar](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md) · [Exercise](labs/53-claim-evidence-conflict-and-abstention/claim_review.py)
+- **Day 54 — Independent Evidence and Source Lineage**
+- [English notes](labs/54-independent-evidence-and-source-lineage/notes.md) · [Türkçe notlar](labs/54-independent-evidence-and-source-lineage/notes.tr.md) · [Exercise](labs/54-independent-evidence-and-source-lineage/lineage.py) · [Regression tests](labs/54-independent-evidence-and-source-lineage/test_lab.py)
