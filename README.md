@@ -65,6 +65,7 @@ The goal is to understand how modern LLM applications are structured, where trus
 - [Day 52 — Claim Units and Evidence Normalization](labs/52-claim-units-and-evidence-normalization/notes.md)
 - [Day 53 — Claim Evidence Conflict and Abstention](labs/53-claim-evidence-conflict-and-abstention/notes.md)
 - [Day 54 — Independent Evidence and Source Lineage](labs/54-independent-evidence-and-source-lineage/notes.md)
+- [Day 55 — Evidence Lineage Cycle Detection](labs/55-evidence-lineage-cycle-detection/notes.md)
 
 ## Learning path
 
@@ -160,6 +161,7 @@ Amaç modern LLM uygulamalarının nasıl kurulduğunu, trust boundary'lerin ner
 - [Gün 52 — İddia Birimleri ve Kanıt Normalizasyonu](labs/52-claim-units-and-evidence-normalization/notes.tr.md)
 - [Gün 53 — İddia Kanıtı Çelişkisi ve Çekimserlik](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md)
 - [Gün 54 — Bağımsız Kanıt ve Kaynak Soyu](labs/54-independent-evidence-and-source-lineage/notes.tr.md)
+- [Gün 55 — Kanıt Soyunda Döngü Tespiti](labs/55-evidence-lineage-cycle-detection/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -196,5 +198,5 @@ AI security çalışmalarını yalnızca sahibi olduğunuz veya test etmek için
 
 ## Latest lab
 
-- **Day 54 — Independent Evidence and Source Lineage**
-- [English notes](labs/54-independent-evidence-and-source-lineage/notes.md) · [Türkçe notlar](labs/54-independent-evidence-and-source-lineage/notes.tr.md) · [Exercise](labs/54-independent-evidence-and-source-lineage/lineage.py) · [Regression tests](labs/54-independent-evidence-and-source-lineage/test_lab.py)
+- **Day 55 — Evidence Lineage Cycle Detection**
+- [English notes](labs/55-evidence-lineage-cycle-detection/notes.md) · [Türkçe notlar](labs/55-evidence-lineage-cycle-detection/notes.tr.md) · [Exercise](labs/55-evidence-lineage-cycle-detection/lab.py) · [Regression tests](labs/55-evidence-lineage-cycle-detection/test_lab.py)
