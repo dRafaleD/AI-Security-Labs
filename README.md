@@ -66,6 +66,7 @@ The goal is to understand how modern LLM applications are structured, where trus
 - [Day 53 — Claim Evidence Conflict and Abstention](labs/53-claim-evidence-conflict-and-abstention/notes.md)
 - [Day 54 — Independent Evidence and Source Lineage](labs/54-independent-evidence-and-source-lineage/notes.md)
 - [Day 55 — Evidence Lineage Cycle Detection](labs/55-evidence-lineage-cycle-detection/notes.md)
+- [Day 56 — Bounded Evidence Lineage Traversal](labs/56-bounded-evidence-lineage-traversal/notes.md)
 
 ## Learning path
 
@@ -162,6 +163,7 @@ Amaç modern LLM uygulamalarının nasıl kurulduğunu, trust boundary'lerin ner
 - [Gün 53 — İddia Kanıtı Çelişkisi ve Çekimserlik](labs/53-claim-evidence-conflict-and-abstention/notes.tr.md)
 - [Gün 54 — Bağımsız Kanıt ve Kaynak Soyu](labs/54-independent-evidence-and-source-lineage/notes.tr.md)
 - [Gün 55 — Kanıt Soyunda Döngü Tespiti](labs/55-evidence-lineage-cycle-detection/notes.tr.md)
+- [Gün 56 — Sınırlı Kanıt Soyu Gezintisi](labs/56-bounded-evidence-lineage-traversal/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -198,5 +200,5 @@ AI security çalışmalarını yalnızca sahibi olduğunuz veya test etmek için
 
 ## Latest lab
 
-- **Day 55 — Evidence Lineage Cycle Detection**
-- [English notes](labs/55-evidence-lineage-cycle-detection/notes.md) · [Türkçe notlar](labs/55-evidence-lineage-cycle-detection/notes.tr.md) · [Exercise](labs/55-evidence-lineage-cycle-detection/lab.py) · [Regression tests](labs/55-evidence-lineage-cycle-detection/test_lab.py)
+- **Day 56 — Bounded Evidence Lineage Traversal**
+- [English notes](labs/56-bounded-evidence-lineage-traversal/notes.md) · [Türkçe notlar](labs/56-bounded-evidence-lineage-traversal/notes.tr.md) · [Exercise](labs/56-bounded-evidence-lineage-traversal/lab.py) · [Regression tests](labs/56-bounded-evidence-lineage-traversal/test_lab.py)
