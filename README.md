@@ -67,6 +67,8 @@ The goal is to understand how modern LLM applications are structured, where trus
 - [Day 54 — Independent Evidence and Source Lineage](labs/54-independent-evidence-and-source-lineage/notes.md)
 - [Day 55 — Evidence Lineage Cycle Detection](labs/55-evidence-lineage-cycle-detection/notes.md)
 - [Day 56 — Bounded Evidence Lineage Traversal](labs/56-bounded-evidence-lineage-traversal/notes.md)
+- [Day 57 — Lineage Edge Budget](labs/57-lineage-edge-budget/notes.md)
+- [Day 58 — Lineage Root Allowlist](labs/58-lineage-root-allowlist/notes.md)
 
 ## Learning path
 
@@ -164,6 +166,8 @@ Amaç modern LLM uygulamalarının nasıl kurulduğunu, trust boundary'lerin ner
 - [Gün 54 — Bağımsız Kanıt ve Kaynak Soyu](labs/54-independent-evidence-and-source-lineage/notes.tr.md)
 - [Gün 55 — Kanıt Soyunda Döngü Tespiti](labs/55-evidence-lineage-cycle-detection/notes.tr.md)
 - [Gün 56 — Sınırlı Kanıt Soyu Gezintisi](labs/56-bounded-evidence-lineage-traversal/notes.tr.md)
+- [Gün 57 — Kaynak grafiğinde kenar bütçesi](labs/57-lineage-edge-budget/notes.tr.md)
+- [Gün 58 — Kanıt kökü izin listesi](labs/58-lineage-root-allowlist/notes.tr.md)
 
 ## Öğrenme yolu
 
@@ -200,5 +204,5 @@ AI security çalışmalarını yalnızca sahibi olduğunuz veya test etmek için
 
 ## Latest lab
 
-- **Day 56 — Bounded Evidence Lineage Traversal**
-- [English notes](labs/56-bounded-evidence-lineage-traversal/notes.md) · [Türkçe notlar](labs/56-bounded-evidence-lineage-traversal/notes.tr.md) · [Exercise](labs/56-bounded-evidence-lineage-traversal/lab.py) · [Regression tests](labs/56-bounded-evidence-lineage-traversal/test_lab.py)
+- **Day 58 — Lineage Root Allowlist**
+- [English notes](labs/58-lineage-root-allowlist/notes.md) · [Türkçe notlar](labs/58-lineage-root-allowlist/notes.tr.md) · [Exercise and checks](labs/58-lineage-root-allowlist/lab.py)
